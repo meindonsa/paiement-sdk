@@ -1,0 +1,40 @@
+{
+  "name": "payiment-sdk",
+  "version": "0.0.1",
+  "description": "TypeScript SDK for PVit (Mobile Money & GIMAC payments in the CEMAC zone)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "tests": "vitest run"
+  },
+  "keywords": [
+    "payment",
+    "mobile-money",
+    "pvit",
+    "gimac",
+    "cemac",
+    "airtel-money",
+    "moov-money"
+  ],
+  "author": "Meindonsa",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

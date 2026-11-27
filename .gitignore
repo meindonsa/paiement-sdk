@@ -1,0 +1,13 @@
+# IDEA
+.idea
+
+# Dependencies
+node_modules
+
+# Build
+dist
+
+# Environments
+.env
+.env.prod
+.env.local
